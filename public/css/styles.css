@@ -766,6 +766,26 @@ img {
     order: -1;
     width: 100%;
   }
+
+  .site-header--home .container {
+    flex-wrap: wrap;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .site-header--home .nav-links {
+    flex-wrap: wrap;
+    gap: 12px 24px;
+  }
+
+  .site-header--home .nav-links a {
+    padding: 0;
+  }
+
+  .site-header--home .nav-links .btn {
+    margin-left: 0;
+    padding: 10px 20px;
+  }
 }
 
 @media (max-width: 768px) {
@@ -795,7 +815,6 @@ img {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  
   .playbook-grid {
     grid-template-columns: 1fr;
   }
